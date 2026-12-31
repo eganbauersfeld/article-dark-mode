@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dark Mode for Articles</title>
+<link rel="stylesheet" href="popup.css">
+<body>
+<h1>Article dark mode</h1>
+<fieldset id="site"><legend id="host">This site</legend><div class="track">
+  <label><input type="radio" name="site" value="default"><span>Default</span></label>
+  <label><input type="radio" name="site" value="on"><span>Always dark</span></label>
+  <label><input type="radio" name="site" value="off"><span>Never</span></label>
+</div></fieldset>
+<p class="hint" id="unavailable" hidden>Not available on this tab. If it was open before you installed the extension, reload it.</p>
+<fieldset><legend>On white pages</legend><div class="track">
+  <label><input type="radio" name="auto" value="ask"><span>Show button</span></label>
+  <label><input type="radio" name="auto" value="articles"><span>Darken articles</span></label>
+</div></fieldset>
+<fieldset><legend>Shade</legend><div class="track">
+  <label><input type="radio" name="shade" value="charcoal"><span>Charcoal</span></label>
+  <label><input type="radio" name="shade" value="black"><span>Black</span></label>
+</div></fieldset>
+<label class="check"><input type="checkbox" id="dimImages"> Dim images slightly</label>
+<p class="hint">Pages that are already dark are left alone.<br>Shortcut for this page: <kbd id="key">Alt+Shift+K</kbd></p>
+<script src="popup.js"></script>
+</body>
+</html>
